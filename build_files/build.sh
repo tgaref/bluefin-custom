@@ -29,7 +29,10 @@ dnf5 install -y \
      borgbackup \
      noctalia \
      libvterm \
-     libvterm-devel
+     libvterm-devel \
+     cmake \
+     libtool \
+     distrobox
 
 # Install Umbriel from the Terra repository
 dnf5 install -y --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
