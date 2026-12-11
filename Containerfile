@@ -4,8 +4,11 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-FROM ghcr.io/ublue-os/bluefin-dx:stable
+FROM quay.io/fedora-ostree-desktops/silverblue:45
+LABEL containers.bootc="1"
+LABEL ostree.bootable="1"
 ## Other possible base images include:
+# FROM ghcr.io/ublue-os/bluefin-dx:stable
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
 # FROM ghcr.io/ublue-os/bluefin-nvidia-open:stable
