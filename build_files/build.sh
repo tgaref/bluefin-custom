@@ -38,6 +38,9 @@ dnf5 install -y \
 dnf5 install -y --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
 dnf5 install -y umbriel-nightly
 
+# Remove base Firefox RPM in favor of the Flatpak
+dnf5 remove -y firefox
+
 # Use a COPR Example:
 #
 # dnf5 -y copr enable ublue-os/staging
