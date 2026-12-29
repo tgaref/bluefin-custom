@@ -35,6 +35,8 @@ dnf5 install -y \
      distrobox \
      NetworkManager-pptp \
      NetworkManager-pptp-gnome \
+     NetworkManager-strongswan \
+     NetworkManager-strongswan-gnome \
      network-manager-applet \
      nm-connection-editor
 
