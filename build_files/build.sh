@@ -33,8 +33,6 @@ dnf5 install -y \
      cmake \
      libtool \
      distrobox \
-     NetworkManager-pptp \
-     NetworkManager-pptp-gnome \
      NetworkManager-strongswan \
      NetworkManager-strongswan-gnome \
      network-manager-applet \
@@ -46,14 +44,6 @@ dnf5 install -y umbriel-nightly
 
 # Remove base Firefox RPM in favor of the Flatpak
 dnf5 remove -y firefox
-
-# pptp creates /var/run/pptp directly instead of via tmpfiles.d, breaking the /var/run -> ../run symlink
-if [ ! -L /var/run ]; then
-    rm -rf /var/run/pptp
-    rmdir /var/run
-    ln -s ../run /var/run
-fi
-echo 'd /run/pptp 0750 root root -' > /usr/lib/tmpfiles.d/pptp.conf
 
 # Use a COPR Example:
 #
