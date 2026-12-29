@@ -32,7 +32,11 @@ dnf5 install -y \
      libvterm-devel \
      cmake \
      libtool \
-     distrobox
+     distrobox \
+     NetworkManager-pptp \
+     NetworkManager-pptp-gnome \
+     network-manager-applet \
+     nm-connection-editor
 
 # Install Umbriel from the Terra repository
 dnf5 install -y --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
